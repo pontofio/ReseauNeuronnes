@@ -1,7 +1,7 @@
 # Prédiction de la qualité du vin rouge par réseaux de neurones
 
 **Binôme :** Fiona Pontoparia · Benoit Serrain  
-**Formation :** Promeo FA27 INFO — Module Réseaux de neurones  
+**Formation :** Promeo FA27 INFO — Automatique et Réseaux de neurones  
 **Date de rendu :** 3 décembre 2026  
 
 ---
